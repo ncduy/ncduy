@@ -27,7 +27,16 @@
         noData: 'No results',
         depth: 3,
         namespace: 'samplecad'
-      }
+      },
+      notFoundPage: true,
+      plugins: [
+        // Footer on every page
+        function (hook) {
+          hook.beforeEach(function (markdown) {
+            return markdown + '\n\n---\n\n&copy; 2026 NCD software | [Source on GitHub](https://github.com/ncduy/ncduy)';
+          });
+        }
+      ]
     }
   </script>
   <!-- Docsify resource -->
