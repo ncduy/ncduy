@@ -1,4 +1,4 @@
-/* colours from werc, the software behind cat-v.org */
+/* colours, type and side bar from werc, the software behind cat-v.org */
 :root {
 	color-scheme: light;
 	--orange: #ff6d06;
@@ -12,50 +12,64 @@ body {
 	margin: 0;
 	background: #fff;
 	color: #000;
-	font-family: sans-serif;
-	line-height: 1.4;
+	font-family: Helvetica, Verdana, Arial, 'Liberation Sans', FreeSans, sans-serif;
+	font-size: 84%;
+	line-height: 1.5;
 }
 
 a { color: var(--link); }
 main a:hover { color: var(--bar); }
-h1, h2 { padding-bottom: 0.2em; color: var(--link); }
-h1 { margin: 1em 0 0.6em; border-bottom: 2px solid; font-size: 1.4em; }
-h2 { margin: 1.2em 0 0.6em; border-bottom: 1px solid; font-size: 1.15em; }
+h1, h2 { margin: 1.5em 0 0; padding: 0.5ex 0 0.5ex 0.6ex; color: var(--link); }
+h1 { border-bottom: 2px solid; font-size: 145.5%; }
+h2 { border-bottom: 1px solid; font-size: 115.5%; }
+main p, main table { margin: 1em 1ex; }
 main > :first-child { margin-top: 0; }
-pre { padding: 0.8em; overflow-x: auto; background: #eee; }
+code { font-size: 1.1em; }
+pre { margin: 1em 1ex; padding: 0.8em; font-size: 1.2em; overflow-x: auto; background: #eee; }
 table { border-collapse: collapse; }
 th, td { padding: 0.4em 0.8em; border: 1px solid #000; text-align: left; vertical-align: top; }
 th { background: #abc; }
 td { background: #def; }
-figure { margin: 1.5em 0; }
-figure svg { display: block; width: 100%; height: auto; }
-figcaption { margin-top: 0.5em; font-size: 0.9em; }
+figure { margin: 1.5em 1ex; }
+figure svg { display: block; width: 100%; max-width: 640px; height: auto; }
+figcaption { margin-top: 0.5em; }
 
 /* sample text notice */
 mark { padding: 0.1em 0.3em; background: #fff6bf; color: #514721; outline: 1px solid #ffd324; }
 
-header { padding: 0.6em 0.7em; background: var(--orange); border: solid #000; border-width: 2px 0; font-size: 1.78em; }
+header { padding: 0.25ex 4mm; background: var(--orange); border: solid #000; border-width: 2px 0; font-size: 233%; }
 header a { color: #000; text-decoration: none; }
-header span { margin-left: 0.7em; font-size: 0.75em; font-style: italic; }
+header span { margin-left: 1em; font-size: 50%; font-style: italic; }
 
-#menu { display: flex; padding: 0.35em; background: var(--bar); }
-#menu a { padding: 0.35em 0.6em; color: #fff; text-decoration: none; }
+#menu { display: flex; padding: 0 0.4em; background: var(--bar); }
+#menu a { padding: 0.15em 0.5em; font-size: 91%; color: #fff; text-decoration: none; }
 #menu a:hover { background: var(--bar-hover); }
 #menu .right { margin-left: auto; }
 [aria-current] { font-weight: bold; }
 
-#content { display: flex; align-items: flex-start; }
-#nav { flex: 0 0 200px; box-sizing: border-box; padding: 1em 0; border-right: 1px solid var(--rule); }
-#nav ul { margin: 0; padding: 0; list-style: none; }
-#nav a { display: block; padding: 0.4em 1em 0.4em 0.8em; border-left: 0.2em solid transparent; text-decoration: none; }
-#nav a[aria-current] { color: #000; }
+#content { display: flex; }
+#nav { flex: 0 0 16em; box-sizing: border-box; border-right: 1px solid var(--rule); }
+#nav ul { margin: 0; padding: 0 0 0.3em; border-bottom: 1px solid var(--rule); list-style: none; }
+#nav a {
+	display: block;
+	padding: 0.25em 1ex 0.25em 2mm;
+	border-left: 0.2em solid #fff;
+	font-size: 102%;
+	font-weight: bold;
+	text-decoration: none;
+	text-transform: capitalize;
+}
+#nav a::before { content: "\203a\a0"; }
+#nav a[aria-current] { color: #000; font-style: italic; }
+#nav a[aria-current]::before { content: "\bb\a0"; font-style: normal; }
 #nav a:hover { background: var(--bar); border-color: #000; color: #fff; }
-main { flex: 1; min-width: 0; max-width: 46em; padding: 1.5em; }
+main { flex: 1; min-width: 0; max-width: 70em; padding: 1em 5mm 5mm; }
 main:focus { outline: none; }
 
 @media (max-width: 600px) {
+	body { font-size: 100%; }
+	header { font-size: 170%; }
 	#content { display: block; }
-	#nav { padding: 0.3em 0; border-right: 0; border-bottom: 1px solid var(--rule); }
-	#nav ul { display: flex; flex-wrap: wrap; }
-	#nav a { padding: 0.4em 0.5em; }
+	#nav { border-right: 0; }
+	#nav a { padding: 0.45em 2mm; }
 }
