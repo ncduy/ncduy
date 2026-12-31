@@ -1,3 +1,13 @@
+/* colours from werc, the software behind cat-v.org */
+:root {
+	color-scheme: light;
+	--orange: #ff6d06;
+	--bar: #6487dc;
+	--bar-hover: #003399;
+	--link: #0066cc;
+	--rule: #ddd;
+}
+
 body {
 	margin: 0;
 	background: #fff;
@@ -6,53 +16,46 @@ body {
 	line-height: 1.4;
 }
 
-a { color: #005386; }
-h1 { margin: 1em 0 0.4em; font-size: 1.4em; }
-h2 { margin: 1.2em 0 0.4em; font-size: 1.15em; }
+a { color: var(--link); }
+main a:hover { color: var(--bar); }
+h1, h2 { padding-bottom: 0.2em; color: var(--link); }
+h1 { margin: 1em 0 0.6em; border-bottom: 2px solid; font-size: 1.4em; }
+h2 { margin: 1.2em 0 0.6em; border-bottom: 1px solid; font-size: 1.15em; }
 main > :first-child { margin-top: 0; }
 pre { padding: 0.8em; overflow-x: auto; background: #eee; }
 table { border-collapse: collapse; }
-th, td { padding: 0.4em 1.2em 0.4em 0; border-bottom: 1px solid #ccc; text-align: left; vertical-align: top; }
+th, td { padding: 0.4em 0.8em; border: 1px solid #000; text-align: left; vertical-align: top; }
+th { background: #abc; }
+td { background: #def; }
 figure { margin: 1.5em 0; }
 figure svg { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 0.5em; font-size: 0.9em; }
 
 /* sample text notice */
-mark { background: #fe6; color: #000; }
+mark { padding: 0.1em 0.3em; background: #fff6bf; color: #514721; outline: 1px solid #ffd324; }
 
-header { padding: 0.6em 0.7em; background: #eee; color: #555; font-size: 1.78em; }
-header a { color: #17a; text-decoration: none; }
+header { padding: 0.6em 0.7em; background: var(--orange); border: solid #000; border-width: 2px 0; font-size: 1.78em; }
+header a { color: #000; text-decoration: none; }
 header span { margin-left: 0.7em; font-size: 0.75em; font-style: italic; }
 
-#menu { display: flex; padding: 0.35em; background: #17a; border-bottom: 1px solid #069; }
+#menu { display: flex; padding: 0.35em; background: var(--bar); }
 #menu a { padding: 0.35em 0.6em; color: #fff; text-decoration: none; }
-#menu a:hover { background: #069; }
+#menu a:hover { background: var(--bar-hover); }
 #menu .right { margin-left: auto; }
 [aria-current] { font-weight: bold; }
 
 #content { display: flex; align-items: flex-start; }
-#nav { flex: 0 0 200px; box-sizing: border-box; padding: 1em 0; border-right: 1px dotted #ccc; }
+#nav { flex: 0 0 200px; box-sizing: border-box; padding: 1em 0; border-right: 1px solid var(--rule); }
 #nav ul { margin: 0; padding: 0; list-style: none; }
-#nav a { display: block; padding: 0.4em 1em; text-decoration: none; }
-#nav a:hover { background: #ddd; }
-
+#nav a { display: block; padding: 0.4em 1em 0.4em 0.8em; border-left: 0.2em solid transparent; text-decoration: none; }
+#nav a[aria-current] { color: #000; }
+#nav a:hover { background: var(--bar); border-color: #000; color: #fff; }
 main { flex: 1; min-width: 0; max-width: 46em; padding: 1.5em; }
 main:focus { outline: none; }
 
 @media (max-width: 600px) {
 	#content { display: block; }
-	#nav { padding: 0.3em 0; border-right: 0; border-bottom: 1px dotted #ccc; }
+	#nav { padding: 0.3em 0; border-right: 0; border-bottom: 1px solid var(--rule); }
 	#nav ul { display: flex; flex-wrap: wrap; }
-	#nav a { padding: 0.4em 0.6em; }
-}
-
-@media (prefers-color-scheme: dark) {
-	body { background: #000; color: #bdbdbd; }
-	header, pre { background: #111; }
-	header { color: #999; }
-	header a { color: #4bd; }
-	a { color: #56c8ff; }
-	#nav { border-color: #444; }
-	#nav a:hover { background: #222; }
-	th, td { border-color: #333; }
+	#nav a { padding: 0.4em 0.5em; }
 }
