@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" fill="none" stroke="currentColor" font-family="monospace" font-size="15">
+	<style>
+		svg { color: #222; }
+		@media (prefers-color-scheme: dark) { svg { color: #ddd; } }
+	</style>
+	<rect x="120" y="50" width="400" height="160" rx="24" stroke-width="2.5"/>
+	<circle cx="210" cy="130" r="32" stroke-width="2.5"/>
+	<circle cx="430" cy="130" r="32" stroke-width="2.5"/>
+	<g stroke-width="1" stroke-dasharray="14 4 3 4" opacity=".7">
+		<path d="M160 130H260M210 80V180M380 130H480M430 80V180"/>
+	</g>
+	<g stroke-width="1">
+		<path d="M120 218V272M520 218V272M120 262H520M112 50H58M112 210H58M68 50V210"/>
+		<path d="M453 107L548 30H580"/>
+	</g>
+	<g fill="currentColor" stroke="none">
+		<path d="M120 262l12-4v8zM520 262l-12-4v8zM68 50l-4 12h8zM68 210l-4-12h8zM453 107l7-11 5 6z"/>
+		<text x="320" y="254" text-anchor="middle">100</text>
+		<text x="58" y="130" text-anchor="middle" transform="rotate(-90 58 130)">40</text>
+		<text x="548" y="22">2x &#8960;16</text>
+	</g>
+</svg>
