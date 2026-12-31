@@ -3,12 +3,12 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Usage - TOOLNAME</title>
+	<title>Usage - SampleCAD</title>
 	<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <header>
-	<a href="index.html"><mark>TOOLNAME</mark></a>
+	<a href="index.html">SampleCAD</a>
 	<span>computer-aided design</span>
 </header>
 <nav id="menu">
@@ -19,19 +19,23 @@
 	<a href="contact.html">contact</a>
 </nav>
 <main>
+<p><mark>Sample text: SampleCAD is a made-up tool, not a real product.</mark></p>
 <h1>Usage</h1>
 <h2>Make a first part</h2>
 <ol>
-	<li><mark>Start a new drawing.</mark></li>
-	<li><mark>Draw the outline.</mark></li>
-	<li><mark>Set the dimensions.</mark></li>
-	<li><mark>Export the result.</mark></li>
+	<li>Create a text file named <code>plate.txt</code>.</li>
+	<li>Draw the outline: <code>rect 0 0 100 40 round 6</code></li>
+	<li>Add the two holes: <code>circle 22.5 20 dia 16</code> and <code>circle 77.5 20 dia 16</code></li>
+	<li>Export it: <code>samplecad plate.txt plate.dxf</code></li>
 </ol>
 <h2>Commands and shortcuts</h2>
 <table>
 	<tr><th>Key</th><th>Action</th></tr>
-	<tr><td><mark>key</mark></td><td><mark>action</mark></td></tr>
-	<tr><td><mark>key</mark></td><td><mark>action</mark></td></tr>
+	<tr><td>f</td><td>fit the drawing to the window</td></tr>
+	<tr><td>+ / -</td><td>zoom in / out</td></tr>
+	<tr><td>d</td><td>show or hide dimensions</td></tr>
+	<tr><td>r</td><td>reload the file</td></tr>
+	<tr><td>q</td><td>quit</td></tr>
 </table>
 </main>
 </body>
