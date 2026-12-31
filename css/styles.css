@@ -1,154 +1,41 @@
-/* General Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  background-color: #F5F5F5; /* White Smoke */
-  color: #333;
+	margin: 0;
+	background: #fff;
+	color: #000;
+	font-family: sans-serif;
+	line-height: 1.4;
 }
 
-/* Header */
-#header {
-  background-color: #008080; /* Teal Blue */
-  color: white;
-  padding: 20px;
-  border-bottom: 4px solid #73C2FB; /* Moonstone Blue */
-}
+a { color: #005386; }
+h1 { margin: 1em 0 0.4em; font-size: 1.4em; }
+h2 { margin: 1.2em 0 0.4em; font-size: 1.15em; }
+h1:first-child { margin-top: 0; }
+pre { padding: 0.8em; overflow-x: auto; background: #eee; }
+table { border-collapse: collapse; }
+th, td { padding: 0.4em 1.2em 0.4em 0; border-bottom: 1px solid #ccc; text-align: left; vertical-align: top; }
+figure { margin: 1.5em 0; }
+figure svg { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 0.5em; font-size: 0.9em; }
 
-#header h1 {
-  font-size: 24px;
-  margin-bottom: 10px;
-}
+/* facts still to be filled in */
+mark { background: #fe6; color: #000; }
 
-#top-nav ul {
-  list-style: none;
-  display: flex;
-  justify-content: flex-start;
-  gap: 15px;
-}
+header { padding: 0.6em 0.7em; background: #eee; color: #555; font-size: 1.78em; }
+header a { color: #17a; text-decoration: none; }
+header span { margin-left: 0.7em; font-size: 0.75em; font-style: italic; }
 
-#top-nav ul li {
-  display: inline-block;
-}
+#menu { display: flex; flex-wrap: wrap; padding: 0.35em; background: #17a; border-bottom: 1px solid #069; }
+#menu a { padding: 0.35em 0.6em; color: #fff; text-decoration: none; }
+#menu a:hover { background: #069; }
+#menu a[aria-current] { font-weight: bold; }
 
-#top-nav ul li a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-}
+main { max-width: 46em; padding: 1.5em; }
 
-#top-nav ul li a:hover {
-  color: #AAF0D1; /* Magic Mint */
-}
-
-/* Container */
-#container {
-  display: flex;
-  min-height: calc(100vh - 84px); /* Header + Footer height adjustment */
-}
-
-/* Sidebar */
-#sidebar {
-  width: 250px;
-  background: #73C2FB; /* Moonstone Blue */
-  color: white;
-  padding: 20px;
-}
-
-#sidebar h2 {
-  color: #008080; /* Teal Blue */
-  margin-bottom: 15px;
-}
-
-#sidebar ul {
-  list-style-type: none;
-}
-
-#sidebar ul li {
-  margin-bottom: 10px;
-}
-
-#sidebar ul li a {
-  color: white;
-  text-decoration: none;
-  padding: 10px;
-  display: block;
-  border-radius: 4px;
-  transition: background-color 0.3s ease, transform 0.2s;
-}
-
-#sidebar ul li a:hover {
-  background-color: #AAF0D1; /* Magic Mint */
-  transform: translateX(5px);
-}
-
-/* Content */
-#content {
-  flex-grow: 1;
-  padding: 20px;
-  background: #B0E0E6; /* Powder Blue */
-  border-left: 1px solid #008080; /* Teal Blue */
-  border-radius: 8px;
-}
-
-#content h1 {
-  font-size: 22px;
-  margin-bottom: 15px;
-  color: #008080; /* Teal Blue */
-}
-
-#content p {
-  font-size: 16px;
-  line-height: 1.6;
-}
-
-/* Footer */
-#footer {
-  text-align: center;
-  padding: 10px;
-  background-color: #008080; /* Teal Blue */
-  color: white;
-  font-size: 14px;
-  border-top: 4px solid #73C2FB; /* Moonstone Blue */
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  #container {
-    flex-direction: column;
-  }
-
-  #sidebar {
-    width: 100%;
-    border-right: none;
-    border-bottom: 1px solid #008080; /* Teal Blue */
-  }
-
-  #content {
-    margin: 0;
-  }
-}
-
-@media (max-width: 480px) {
-  #header h1 {
-    font-size: 20px;
-  }
-
-  #sidebar ul li a {
-    padding: 8px;
-    font-size: 14px;
-  }
-
-  #content {
-    padding: 15px;
-  }
-
-  #footer {
-    font-size: 12px;
-  }
+@media (prefers-color-scheme: dark) {
+	body { background: #000; color: #bdbdbd; }
+	header, pre { background: #111; }
+	header { color: #999; }
+	header a { color: #4bd; }
+	a { color: #56c8ff; }
+	th, td { border-color: #333; }
 }
