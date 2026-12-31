@@ -1,0 +1,2 @@
+- [Home](/)
+- [Download](download.md)
