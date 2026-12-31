@@ -5,20 +5,28 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Features - SampleCAD</title>
 	<link rel="stylesheet" href="css/styles.css">
+	<script src="js/app.js" defer></script>
 </head>
 <body>
 <header>
 	<a href="index.html">SampleCAD</a>
 	<span>computer-aided design</span>
 </header>
-<nav id="menu">
-	<a href="index.html">about</a>
-	<a href="features.html" aria-current="page">features</a>
-	<a href="usage.html">usage</a>
-	<a href="download.html">download</a>
-	<a href="contact.html">contact</a>
+<nav id="menu" aria-label="Top">
+	<a href="index.html">home</a>
+	<a class="right" href="download.html">download</a>
 </nav>
-<main>
+<div id="content">
+<nav id="nav" aria-label="Pages">
+	<ul>
+	<li><a href="index.html">about</a></li>
+	<li><a href="features.html" aria-current="page">features</a></li>
+	<li><a href="usage.html">usage</a></li>
+	<li><a href="download.html">download</a></li>
+	<li><a href="contact.html">contact</a></li>
+	</ul>
+</nav>
+<main tabindex="-1">
 <p><mark>Sample text: SampleCAD is a made-up tool, not a real product.</mark></p>
 <h1>Features</h1>
 <table>
@@ -32,5 +40,6 @@
 <h1>What it does not do</h1>
 <p>No 3D modelling, no assemblies, no rendering. It does not open DWG files.</p>
 </main>
+</div>
 </body>
 </html>

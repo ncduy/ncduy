@@ -5,20 +5,28 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>SampleCAD - computer-aided design</title>
 	<link rel="stylesheet" href="css/styles.css">
+	<script src="js/app.js" defer></script>
 </head>
 <body>
 <header>
 	<a href="index.html">SampleCAD</a>
 	<span>computer-aided design</span>
 </header>
-<nav id="menu">
-	<a href="index.html" aria-current="page">about</a>
-	<a href="features.html">features</a>
-	<a href="usage.html">usage</a>
-	<a href="download.html">download</a>
-	<a href="contact.html">contact</a>
+<nav id="menu" aria-label="Top">
+	<a href="index.html" aria-current="page">home</a>
+	<a class="right" href="download.html">download</a>
 </nav>
-<main>
+<div id="content">
+<nav id="nav" aria-label="Pages">
+	<ul>
+	<li><a href="index.html" aria-current="page">about</a></li>
+	<li><a href="features.html">features</a></li>
+	<li><a href="usage.html">usage</a></li>
+	<li><a href="download.html">download</a></li>
+	<li><a href="contact.html">contact</a></li>
+	</ul>
+</nav>
+<main tabindex="-1">
 <p><mark>Sample text: SampleCAD is a made-up tool, not a real product.</mark></p>
 <h1>About</h1>
 <p>SampleCAD is a 2D CAD tool for people who make flat parts: laser-cut plates, brackets and panels. It turns a short text file into a dimensioned drawing.</p>
@@ -48,5 +56,6 @@
 <h2>2026-12-31</h2>
 <p>SampleCAD 0.1 released: <a href="download.html">download</a></p>
 </main>
+</div>
 </body>
 </html>
